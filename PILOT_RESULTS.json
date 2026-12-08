@@ -1,0 +1,322 @@
+{
+  "elapsed_sec": 5.7,
+  "analysis": {
+    "n_seeds": 6,
+    "n_arms": 10,
+    "supported_hypotheses": 0,
+    "total_hypotheses": 10,
+    "arm_summary": {
+      "COMPUTE_MATCHED_NONRECURSIVE": {
+        "n_seeds": 6,
+        "overall_heldout_rate": 0.83333,
+        "early_heldout_rate": 0.83333,
+        "late_heldout_rate": 0.80556,
+        "compounding_delta": -0.02778,
+        "transfer_bitwise_rate": 0.80556,
+        "transfer_multifile_se_rate": 0.88889,
+        "mean_ops_per_solved": 35.14,
+        "mean_admitted_novel": 0.0
+      },
+      "G0_DOUBLE_COMPUTE": {
+        "n_seeds": 6,
+        "overall_heldout_rate": 0.60069,
+        "early_heldout_rate": 0.58333,
+        "late_heldout_rate": 0.62963,
+        "compounding_delta": 0.0463,
+        "transfer_bitwise_rate": 0.41667,
+        "transfer_multifile_se_rate": 0.61111,
+        "mean_ops_per_solved": 162.23,
+        "mean_admitted_novel": 0.0
+      },
+      "G0_FROZEN": {
+        "n_seeds": 6,
+        "overall_heldout_rate": 0.42361,
+        "early_heldout_rate": 0.41667,
+        "late_heldout_rate": 0.42593,
+        "compounding_delta": 0.00926,
+        "transfer_bitwise_rate": 0.36111,
+        "transfer_multifile_se_rate": 0.25,
+        "mean_ops_per_solved": 146.18,
+        "mean_admitted_novel": 0.0
+      },
+      "HUMAN_DESIGNED_EXPERT": {
+        "n_seeds": 6,
+        "overall_heldout_rate": 0.84028,
+        "early_heldout_rate": 0.84259,
+        "late_heldout_rate": 0.83333,
+        "compounding_delta": -0.00926,
+        "transfer_bitwise_rate": 0.69444,
+        "transfer_multifile_se_rate": 0.94444,
+        "mean_ops_per_solved": 27.69,
+        "mean_admitted_novel": 37.0
+      },
+      "KSR95_G2_PREDECESSOR": {
+        "n_seeds": 6,
+        "overall_heldout_rate": 0.8125,
+        "early_heldout_rate": 0.74074,
+        "late_heldout_rate": 0.82407,
+        "compounding_delta": 0.08333,
+        "transfer_bitwise_rate": 0.63889,
+        "transfer_multifile_se_rate": 0.91667,
+        "mean_ops_per_solved": 37.45,
+        "mean_admitted_novel": 35.0
+      },
+      "KSR98_G2_CURIOSITY_ONLINE": {
+        "n_seeds": 6,
+        "overall_heldout_rate": 0.84028,
+        "early_heldout_rate": 0.80556,
+        "late_heldout_rate": 0.83333,
+        "compounding_delta": 0.02778,
+        "transfer_bitwise_rate": 0.72222,
+        "transfer_multifile_se_rate": 0.94444,
+        "mean_ops_per_solved": 30.28,
+        "mean_admitted_novel": 35.83
+      },
+      "KSR98_G2_NO_CURIOSITY": {
+        "n_seeds": 6,
+        "overall_heldout_rate": 0.82639,
+        "early_heldout_rate": 0.77778,
+        "late_heldout_rate": 0.85185,
+        "compounding_delta": 0.07407,
+        "transfer_bitwise_rate": 0.75,
+        "transfer_multifile_se_rate": 0.91667,
+        "mean_ops_per_solved": 30.25,
+        "mean_admitted_novel": 35.83
+      },
+      "KSR98_G3_META_CURIOSITY": {
+        "n_seeds": 6,
+        "overall_heldout_rate": 0.85417,
+        "early_heldout_rate": 0.83333,
+        "late_heldout_rate": 0.86111,
+        "compounding_delta": 0.02778,
+        "transfer_bitwise_rate": 0.80556,
+        "transfer_multifile_se_rate": 0.91667,
+        "mean_ops_per_solved": 29.88,
+        "mean_admitted_novel": 36.67
+      },
+      "KSR98_MULTI_LINEAGE_CURIOSITY_EXCHANGE": {
+        "n_seeds": 6,
+        "overall_heldout_rate": 0.78819,
+        "early_heldout_rate": 0.77778,
+        "late_heldout_rate": 0.78704,
+        "compounding_delta": 0.00926,
+        "transfer_bitwise_rate": 0.66667,
+        "transfer_multifile_se_rate": 0.94444,
+        "mean_ops_per_solved": 50.49,
+        "mean_admitted_novel": 86.17
+      },
+      "KSR98_MULTI_LINEAGE_NO_EXCHANGE": {
+        "n_seeds": 6,
+        "overall_heldout_rate": 0.84375,
+        "early_heldout_rate": 0.7963,
+        "late_heldout_rate": 0.88889,
+        "compounding_delta": 0.09259,
+        "transfer_bitwise_rate": 0.94444,
+        "transfer_multifile_se_rate": 0.88889,
+        "mean_ops_per_solved": 56.49,
+        "mean_admitted_novel": 78.5
+      }
+    },
+    "hypotheses": [
+      {
+        "id": "H01",
+        "description": "Curiosity online G2 beats frozen G0",
+        "arm_a": "KSR98_G2_CURIOSITY_ONLINE",
+        "arm_b": "G0_FROZEN",
+        "metric": "overall_heldout_rate",
+        "sesoi": 0.02,
+        "stats": {
+          "n_seeds": 6,
+          "mean_a": 0.84028,
+          "mean_b": 0.42361,
+          "mean_delta": 0.41667,
+          "ci95_lo": 0.39236,
+          "ci95_hi": 0.44444,
+          "p_raw": 0.013999,
+          "p_holm": 0.13999
+        },
+        "verdict": "NOT_SUPPORTED"
+      },
+      {
+        "id": "H02",
+        "description": "Curiosity online G2 beats 2x-compute frozen G0",
+        "arm_a": "KSR98_G2_CURIOSITY_ONLINE",
+        "arm_b": "G0_DOUBLE_COMPUTE",
+        "metric": "overall_heldout_rate",
+        "sesoi": 0.02,
+        "stats": {
+          "n_seeds": 6,
+          "mean_a": 0.84028,
+          "mean_b": 0.60069,
+          "mean_delta": 0.23958,
+          "ci95_lo": 0.20833,
+          "ci95_hi": 0.27083,
+          "p_raw": 0.017398,
+          "p_holm": 0.152982
+        },
+        "verdict": "NOT_SUPPORTED"
+      },
+      {
+        "id": "H03",
+        "description": "Curiosity online G2 beats compute-matched non-recursive (KSR-95 Wall H02)",
+        "arm_a": "KSR98_G2_CURIOSITY_ONLINE",
+        "arm_b": "COMPUTE_MATCHED_NONRECURSIVE",
+        "metric": "overall_heldout_rate",
+        "sesoi": 0.02,
+        "stats": {
+          "n_seeds": 6,
+          "mean_a": 0.84028,
+          "mean_b": 0.83333,
+          "mean_delta": 0.00694,
+          "ci95_lo": -0.01736,
+          "ci95_hi": 0.02778,
+          "p_raw": 0.387661,
+          "p_holm": 1.0
+        },
+        "verdict": "INFORMATIVE_NULL"
+      },
+      {
+        "id": "H04",
+        "description": "Curiosity online G2 beats strong human-designed expert (KSR-95 Wall H04)",
+        "arm_a": "KSR98_G2_CURIOSITY_ONLINE",
+        "arm_b": "HUMAN_DESIGNED_EXPERT",
+        "metric": "overall_heldout_rate",
+        "sesoi": 0.02,
+        "stats": {
+          "n_seeds": 6,
+          "mean_a": 0.84028,
+          "mean_b": 0.84028,
+          "mean_delta": 0.0,
+          "ci95_lo": -0.04167,
+          "ci95_hi": 0.04514,
+          "p_raw": 0.59924,
+          "p_holm": 1.0
+        },
+        "verdict": "INFORMATIVE_NULL"
+      },
+      {
+        "id": "H05",
+        "description": "KSR-98 curiosity G2 beats frozen KSR-95 G2 predecessor",
+        "arm_a": "KSR98_G2_CURIOSITY_ONLINE",
+        "arm_b": "KSR95_G2_PREDECESSOR",
+        "metric": "overall_heldout_rate",
+        "sesoi": 0.02,
+        "stats": {
+          "n_seeds": 6,
+          "mean_a": 0.84028,
+          "mean_b": 0.8125,
+          "mean_delta": 0.02778,
+          "ci95_lo": -0.01042,
+          "ci95_hi": 0.06944,
+          "p_raw": 0.166983,
+          "p_holm": 1.0
+        },
+        "verdict": "NOT_SUPPORTED"
+      },
+      {
+        "id": "H06",
+        "description": "Curiosity + shrinkage beats online G2 without curiosity (causal ablation)",
+        "arm_a": "KSR98_G2_CURIOSITY_ONLINE",
+        "arm_b": "KSR98_G2_NO_CURIOSITY",
+        "metric": "overall_heldout_rate",
+        "sesoi": 0.02,
+        "stats": {
+          "n_seeds": 6,
+          "mean_a": 0.84028,
+          "mean_b": 0.82639,
+          "mean_delta": 0.01389,
+          "ci95_lo": -0.04167,
+          "ci95_hi": 0.06944,
+          "p_raw": 0.369563,
+          "p_holm": 1.0
+        },
+        "verdict": "INFORMATIVE_NULL"
+      },
+      {
+        "id": "H07",
+        "description": "Third-order meta-curiosity G3 improves over G2 (honest higher-order test)",
+        "arm_a": "KSR98_G3_META_CURIOSITY",
+        "arm_b": "KSR98_G2_CURIOSITY_ONLINE",
+        "metric": "overall_heldout_rate",
+        "sesoi": 0.02,
+        "stats": {
+          "n_seeds": 6,
+          "mean_a": 0.85417,
+          "mean_b": 0.84028,
+          "mean_delta": 0.01389,
+          "ci95_lo": -0.03125,
+          "ci95_hi": 0.05208,
+          "p_raw": 0.374863,
+          "p_holm": 1.0
+        },
+        "verdict": "INFORMATIVE_NULL"
+      },
+      {
+        "id": "H08",
+        "description": "Curiosity-routed multi-lineage exchange beats no-exchange",
+        "arm_a": "KSR98_MULTI_LINEAGE_CURIOSITY_EXCHANGE",
+        "arm_b": "KSR98_MULTI_LINEAGE_NO_EXCHANGE",
+        "metric": "overall_heldout_rate",
+        "sesoi": 0.02,
+        "stats": {
+          "n_seeds": 6,
+          "mean_a": 0.78819,
+          "mean_b": 0.84375,
+          "mean_delta": -0.05556,
+          "ci95_lo": -0.09722,
+          "ci95_hi": -0.01042,
+          "p_raw": 0.969703,
+          "p_holm": 1.0
+        },
+        "verdict": "NOT_SUPPORTED"
+      },
+      {
+        "id": "H09",
+        "description": "Curiosity G2 beats human-designed expert on completely unseen Domain E bitwise/piecewise",
+        "arm_a": "KSR98_G2_CURIOSITY_ONLINE",
+        "arm_b": "HUMAN_DESIGNED_EXPERT",
+        "metric": "transfer_bitwise_rate",
+        "sesoi": 0.02,
+        "stats": {
+          "n_seeds": 6,
+          "mean_a": 0.72222,
+          "mean_b": 0.69444,
+          "mean_delta": 0.02778,
+          "ci95_lo": -0.05556,
+          "ci95_hi": 0.11111,
+          "p_raw": 0.506049,
+          "p_holm": 1.0
+        },
+        "verdict": "NOT_SUPPORTED"
+      },
+      {
+        "id": "H10",
+        "description": "Curiosity G2 beats frozen G0 on completely unseen Domain F multi-file SE repair",
+        "arm_a": "KSR98_G2_CURIOSITY_ONLINE",
+        "arm_b": "G0_FROZEN",
+        "metric": "transfer_multifile_se_rate",
+        "sesoi": 0.02,
+        "stats": {
+          "n_seeds": 6,
+          "mean_a": 0.94444,
+          "mean_b": 0.25,
+          "mean_delta": 0.69444,
+          "ci95_lo": 0.58333,
+          "ci95_hi": 0.80556,
+          "p_raw": 0.016998,
+          "p_holm": 0.152982
+        },
+        "verdict": "NOT_SUPPORTED"
+      }
+    ],
+    "secondary_multifile_se_vs_human": {
+      "n_seeds": 6,
+      "mean_a": 0.94444,
+      "mean_b": 0.94444,
+      "mean_delta": 0.0,
+      "ci95_lo": 0.0,
+      "ci95_hi": 0.0,
+      "p_raw": 1.0
+    }
+  }
+}

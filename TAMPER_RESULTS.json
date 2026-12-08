@@ -1,0 +1,6 @@
+{
+  "schema": "cain42.ksr98.tamper_suite.v1",
+  "campaign": "KSR-98",
+  "cases_tested": 10,
+  "cases_rejected": 10
+}

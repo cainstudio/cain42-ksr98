@@ -1,0 +1,9 @@
+{
+  "arch": "x86_64",
+  "campaign": "KSR-98",
+  "engine_merkle_root": "f5c2966cb40166c4229f6bf8ebcf3842f7e1a1697f3e76cba15e6d391d2da8be",
+  "frozen_at": "2026-12-08T03:16:03Z",
+  "preregistration_sha256": "186d97053f1fecb680bb1395f208709fbf5a363645d3c6fea57e9b3add7e0959",
+  "python": "3.14.4",
+  "schema": "cain42.ksr98.freeze.v1"
+}
